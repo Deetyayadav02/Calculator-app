@@ -1,0 +1,60 @@
+#conditional statements
+a = 10
+b = 10
+print (a == b)
+print(a !=b)
+
+#if condition:
+#    statement 1
+#    statement 2
+
+if a ==b:
+    print("yes a is equal to b")
+    print("end of if")
+
+a == 10
+b == 20
+
+#elseif statement
+
+if a == b:
+    print("yes a is equal to b")
+else:
+     print("a is not equal to b")
+
+
+#task
+#write a program to check the eligibility of th user to vote
+ 
+ #if condition
+age = 15
+if age>= 18:
+    print("the person is eligible to vote")
+    print("end of if")
+
+#else if condition
+
+age = 22
+if age>= 18:
+    print("yes the person is eligible")
+else:
+    print("no the person is not eligible")
+
+
+#using input function
+
+age = int(input("enter the age:"))
+
+if age>= 18:
+    print("the user is eligible to vote")
+else:
+    print("the user is not eligible to vote")
+
+#elif statement
+
+if a > b:
+    print("a > b")
+elif a < b:
+    print("b < a")
+else:
+    print("both the values are equal")    
